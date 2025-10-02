@@ -1,0 +1,8 @@
+2025-09-01 | Groceries | $45.67 | Bought groceries including fruits and vegetables
+2025-09-03 | Transportation | $15.5 | Bus fare for the week
+2025-09-10 | Entertainment | $25.0 | Movie tickets for a weekend outing
+2025-09-12 | Utilities | $120.75 | Electricity bill for the month
+2025-09-15 | Dining | $35.4 | Dinner at a restaurant with friends
+2025-09-20 | Groceries | $22.3 | Bought snacks and household items
+2025-09-25 | Health | $50.0 | Gym membership fee for the month
+2025-09-22 | Dining | $40.5 | Dinner with family
